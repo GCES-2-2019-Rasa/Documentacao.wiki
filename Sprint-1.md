@@ -24,14 +24,20 @@
 
 - **Pull Request aberto:** https://github.com/GCES-2-2019-Rasa/rasa/pull/1
 
+### Ícaro Pires
 
-### Equipe Y
+#### Issue 1
 
-- **Issue a ser resolvida:**
+- **Issue a ser resolvida:** [Missing dependency for running tests](https://github.com/RasaHQ/rasa/issues/4401)
 
-- **O que foi feito:**
+- **O que foi feito:** Complementei a documentação e adicionei a dependência faltante.
+
+- **Pull Request aberto:** https://github.com/RasaHQ/rasa/pull/4413
+
+#### Issue 2 (WIP)
+
+- **Issue a ser resolvida:** [Run tests in parallel](https://github.com/RasaHQ/rasa/issues/4402)
+
+- **O que foi feito:** Consegui sincronizar as configurações do makefile com o pytest, consertei os problemas de rede nos testes e falta consertar o da extração dos modelos
 
 - **Pull Request aberto:**
-
-
-
