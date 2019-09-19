@@ -8,13 +8,13 @@
 
 - **Pull Request aberto:** Nenhum
 
-### Equipe X
+### Luciana
 
-- **Issue a ser resolvida:**
+- **Issue a ser resolvida:** [Silent failure when the number of intents is less than 2](https://github.com/RasaHQ/rasa/issues/4390)
 
-- **O que foi feito:**
+- **O que foi feito:** Descobri como resolve a issue porém ainda preciso descobrir se a issue ainda existe na nova versão do Rasa
 
-- **Pull Request aberto:**
+- **Pull Request aberto:** Nenhum
 
 
 ### Equipe Y
