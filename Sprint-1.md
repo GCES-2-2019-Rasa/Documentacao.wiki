@@ -16,6 +16,14 @@
 
 - **Pull Request aberto:** Nenhum
 
+### Vinicius Lima
+
+- **Issue a ser resolvida:** [Interactive Learning stores intent payload input messages](https://github.com/RasaHQ/rasa/issues/4038)
+
+- **O que foi feito:** Resolvi a issue fazendo com que as intenções entradas diretamente no modo interactive do rasa fosse filtradas antes dos dados serem salvos no arquivo nlu.md
+
+- **Pull Request aberto:** https://github.com/GCES-2-2019-Rasa/rasa/pull/1
+
 
 ### Equipe Y
 
