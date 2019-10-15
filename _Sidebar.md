@@ -1,1 +1,2 @@
 - [[:heavy_check_mark: Sprint 1 | Sprint 1]]
+- [[:heavy_check_mark: Sprint 2 | Sprint 2]]
