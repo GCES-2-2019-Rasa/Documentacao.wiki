@@ -32,6 +32,6 @@
 
 - **Issue a ser resolvida:** [Run tests in parallel](https://github.com/RasaHQ/rasa/issues/4402)
 
-- **O que foi feito:** Consegui sincronizar as configurações do makefile com o pytest, consertei os problemas de rede nos testes e falta consertar o da extração dos modelos
+- **O que foi feito:** Resolvi os problemas de salvamento dos modelos em paralelo e ajustei algumas coisas menores sobre o paralelismo. Também fiz vários testes com números diferentes de jobs para tentar melhorar o desempenho no CI
 
-- **Pull Request aberto:** [Add missing dependency for running tests](https://github.com/RasaHQ/rasa/pull/4413)
+- **Pull Request aberto:** [Run tests in parallel](https://github.com/RasaHQ/rasa/pull/4504)
