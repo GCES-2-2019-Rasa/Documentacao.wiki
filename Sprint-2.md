@@ -22,7 +22,9 @@
 
 - **O que foi feito:** Foi adicionado um novo método na classe Validator que verifica se não há repetições de exemplos entre intenções distintas. Caso haja alguma repetição, um warning é mostrado para o usuário
 
-- **Pull Request aberto:** [Add validation for duplicated data example in multiple intents](https://github.com/RasaHQ/rasa/pull/4598)
+- **Pull Request aberto:**
+  - [Add validation for duplicated data example in multiple intents](https://github.com/RasaHQ/rasa/pull/4598)
+  - [Remove intents before saving to nlu data file](https://github.com/RasaHQ/rasa/pull/4497)
 
 ### Ícaro Pires
 
