@@ -18,11 +18,11 @@
 
 ### Vinicius Lima
 
-- **Issue a ser resolvida:**
+- **Issue a ser resolvida:** [Utterance Replication Checker](https://github.com/RasaHQ/rasa/issues/4566)
 
-- **O que foi feito:**
+- **O que foi feito:** Foi adicionado um novo método na classe Validator que verifica se não há repetições de exemplos entre intenções distintas. Caso haja alguma repetição, um warning é mostrado para o usuário
 
-- **Pull Request aberto:**
+- **Pull Request aberto:** [Add validation for duplicated data example in multiple intents](https://github.com/RasaHQ/rasa/pull/4598)
 
 ### Ícaro Pires
 
