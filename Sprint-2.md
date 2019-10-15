@@ -30,8 +30,8 @@
 
 #### Issue 1
 
-- **Issue a ser resolvida:**
+- **Issue a ser resolvida:** [Run tests in parallel](https://github.com/RasaHQ/rasa/issues/4402)
 
-- **O que foi feito:**
+- **O que foi feito:** Consegui sincronizar as configurações do makefile com o pytest, consertei os problemas de rede nos testes e falta consertar o da extração dos modelos
 
-- **Pull Request aberto:**
+- **Pull Request aberto:** [Add missing dependency for running tests](https://github.com/RasaHQ/rasa/pull/4413)
