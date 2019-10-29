@@ -30,8 +30,16 @@
 
 #### Issue 1
 
-- **Issue a ser resolvida:** [Run tests in parallel](https://github.com/RasaHQ/rasa/issues/4402)
+- **Issue a ser resolvida:** [Rasa shell hangs forever on `/stop`](https://github.com/RasaHQ/rasa/issues/4630)
 
-- **O que foi feito:** Resolvi os problemas de salvamento dos modelos em paralelo e ajustei algumas coisas menores sobre o paralelismo. Também fiz vários testes com números diferentes de jobs para tentar melhorar o desempenho no CI
+- **O que foi feito:** Adicionei alguns sleep estratégicos para que o event loop fosse liberado para outras tasks quando o `rasa shell` era executado
 
-- **Pull Request aberto:** [Run tests in parallel](https://github.com/RasaHQ/rasa/pull/4504)
+- **Pull Request aberto:** [Yield event loop while receiving messages on rasa shell](https://github.com/RasaHQ/rasa/pull/4677)
+
+#### Issue 2
+
+- **Issue a ser resolvida:** [Rasa shell panics on CTRL + D](https://github.com/RasaHQ/rasa/issues/4632)
+
+- **O que foi feito:** Investiguei a causa do problema e como consertá-lo, descobri que para fazer a issue, na verdade a contribuição deveria ser feita numa biblioteca mantida pelo próprio rasa, mas em outro repositório.
+
+- **Pull Request aberto:** <Nenhum>
