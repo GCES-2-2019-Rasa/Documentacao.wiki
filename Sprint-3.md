@@ -10,11 +10,11 @@
 
 ### Luciana
 
-- **Issue a ser resolvida:** 
+- **Issue a ser resolvida:** [Silent failure when the number of intents is less than 2](https://github.com/RasaHQ/rasa/issues/4390)
 
-- **O que foi feito:**
+- **O que foi feito:** O problema foi resolvido, e o PR aberto para o fork dentro da organização, porém ainda faltam os testes. 
 
-- **Pull Request aberto:** Nenhum
+- **Pull Request aberto:** [Raise a exception when the number of intents is equal one](https://github.com/GCES-2-2019-Rasa/rasa/pull/5)
 
 ### Vinicius Lima
 
