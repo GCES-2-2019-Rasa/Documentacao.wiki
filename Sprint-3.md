@@ -6,7 +6,7 @@
 
 - **O que foi feito:** A exceção foi substituida por um warning e foi feita uma validação da estrutura do JSON acerca da presença de intents, utters e entities.
 
-- **Pull Request aberto:** Nenhum
+- **Pull Request aberto:** [Luis Schema Version incompatibility](https://github.com/GCES-2-2019-Rasa/rasa/pull/6)
 
 ### Luciana
 
