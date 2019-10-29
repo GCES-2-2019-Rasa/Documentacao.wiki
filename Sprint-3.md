@@ -41,3 +41,13 @@
 - **O que foi feito:** Investiguei a causa do problema e como consertá-lo, descobri que para fazer a issue, na verdade a contribuição deveria ser feita numa biblioteca mantida pelo próprio rasa, mas em outro repositório.
 
 - **Pull Request aberto:** <Nenhum>
+
+### João Pedro
+
+#### Issue 1
+
+- **Issue a ser resolvida:** [Rasa init shows traceback error on CTRL + C](https://github.com/RasaHQ/rasa/issues/4694)
+
+- **O que foi feito:** Comecei a investigar a causa do problema.
+
+- **Pull Request aberto:** <Nenhum>
