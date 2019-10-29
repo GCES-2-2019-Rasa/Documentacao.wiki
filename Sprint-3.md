@@ -18,13 +18,11 @@
 
 ### Vinicius Lima
 
-- **Issue a ser resolvida:** [Utterance Replication Checker](https://github.com/RasaHQ/rasa/issues/4566)
+- **Issue a ser resolvida:** [Add template id to bot event](https://github.com/RasaHQ/rasa/issues/4424)
 
-- **O que foi feito:** Foi adicionado um novo método na classe Validator que verifica se não há repetições de exemplos entre intenções distintas. Caso haja alguma repetição, um warning é mostrado para o usuário
+- **O que foi feito:** Melhorar o evento de resposta do bot para incluir o `template name` nos metadados da resposta do bot.
 
-- **Pull Request aberto:**
-  - [Add validation for duplicated data example in multiple intents](https://github.com/RasaHQ/rasa/pull/4598)
-  - [Remove intents before saving to nlu data file](https://github.com/RasaHQ/rasa/pull/4497)
+- **Pull Request aberto:** <Nenhum>
 
 ### Ícaro Pires
 
@@ -43,12 +41,3 @@
 - **O que foi feito:** Investiguei a causa do problema e como consertá-lo, descobri que para fazer a issue, na verdade a contribuição deveria ser feita numa biblioteca mantida pelo próprio rasa, mas em outro repositório.
 
 - **Pull Request aberto:** <Nenhum>
-
-### João Robson
-
-- **Issue a ser resolvida:** [rasa data validate should fail early if domain cannot be read](https://github.com/RasaHQ/rasa/issues/4619)
-
-- **O que foi feito:** Foi adicionado um novo método na classe Validator que verifica se o arquivo do domínio não é vazio. Caso o arquivo seja inválido, a validação é interrompida para reduzir o tamanho do log.
-
-- **Pull Request aberto:**
-  - [Exit early if domain file is invalid](https://github.com/RasaHQ/rasa/pull/4661)
