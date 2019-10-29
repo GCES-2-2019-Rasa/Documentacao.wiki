@@ -10,9 +10,9 @@
 
 ### Luciana
 
-- **Issue a ser resolvida:** 
+- **Issue a ser resolvida:** [Silent failure when the number of intents is less than 2 #4390](https://github.com/RasaHQ/rasa/issues/4390)
 
-- **O que foi feito:**
+- **O que foi feito:** Tive problemas com o ambiente e por isso precisei rodar o projeto em uma maquina virtual. Estou vendo se consigo instalar a minha versão do Rasa e se as modificações deram certo.
 
 - **Pull Request aberto:** Nenhum
 
