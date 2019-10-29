@@ -43,3 +43,12 @@
 - **O que foi feito:** Investiguei a causa do problema e como consertá-lo, descobri que para fazer a issue, na verdade a contribuição deveria ser feita numa biblioteca mantida pelo próprio rasa, mas em outro repositório.
 
 - **Pull Request aberto:** <Nenhum>
+
+### João Robson
+
+- **Issue a ser resolvida:** [rasa data validate should fail early if domain cannot be read](https://github.com/RasaHQ/rasa/issues/4619)
+
+- **O que foi feito:** Foi adicionado um novo método na classe Validator que verifica se o arquivo do domínio não é vazio. Caso o arquivo seja inválido, a validação é interrompida para reduzir o tamanho do log.
+
+- **Pull Request aberto:**
+  - [Exit early if domain file is invalid](https://github.com/RasaHQ/rasa/pull/4661)
