@@ -50,4 +50,4 @@
 
 - **O que foi feito:** Comecei a investigar a causa do problema.
 
-- **Pull Request aberto:** <Nenhum>
+- **Pull Request aberto:** [Added another logic value in one of the path ifs](https://github.com/RasaHQ/rasa/pull/4711)
