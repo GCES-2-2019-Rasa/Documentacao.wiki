@@ -1,4 +1,4 @@
-This file contains the contributions made by this group.
+This file contains the contributions made by this group of the discipline GCES (Management, Configuration, and Evolution of Software) made by Dr. Renato Coral.
 
 |**Contributor**|**PR**|
 |---|---|
