@@ -8,3 +8,4 @@ This file contains the contributions made by this group of the discipline GCES (
 |[João Pereira](https://github.com/jplpereira)|[#4711](https://github.com/RasaHQ/rasa/pull/4711)|
 |[João Robson](https://github.com/joaorobson)|[#4661](https://github.com/RasaHQ/rasa/pull/4661)|
 |[Vinicius Bernardo](https://github.com/ViniciusBernardo)|[#4598](https://github.com/RasaHQ/rasa/pull/4598)|
+|[Luciana Ribeiro](https://github.com/lucianaribeiro)|[#4831](https://github.com/RasaHQ/rasa/pull/4831)|
