@@ -18,7 +18,7 @@
 
 - **O que foi feito:** Foi iniciada a refatoração dos construtores.
 
-- **[WIP] Pull Request aberto:** [Refactoring constructors](https://github.com/RasaHQ/rasa/pull/4847)
+- **[WIP] Pull Request aberto:** [Refactoring constructors](https://github.com/RasaHQ/rasa/pull/4848)
 
 #### Issue 2
 
