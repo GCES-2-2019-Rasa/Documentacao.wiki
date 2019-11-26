@@ -43,3 +43,14 @@
 - **Issue a ser resolvida**: [CLI No longer accepts "num_threads" as a parameter for the sklearn intent classifier](https://github.com/RasaHQ/rasa/issues/4141)
 
 - **O que foi feito:** Esperando resposta para iniciar a issue
+
+### Lucas Lermen
+
+#### Issue 1
+
+- **Issue a ser resolvida:** [Luis Schema Version incompatibility](https://github.com/RasaHQ/rasa/issues/1790) 
+ e Mudanças de clean e solid code
+
+- **O que foi feito:** No começo da sprint, gastou-se tempo coma resolução do problema do LUIS, e após isso e muita dificuldade para encontrar o que fazer em relação as duas técnicas,o nome de algumas variáveis foram alteradas.
+
+- **Pull Request aberto:** [Luis Schema Version incompatibility](https://github.com/GCES-2-2019-Rasa/rasa/pull/6)
