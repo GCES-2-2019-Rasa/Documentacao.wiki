@@ -14,11 +14,11 @@
 
 #### Issue 1
 
-- **Issue a ser resolvida:** [Move code out of __init__.py](https://github.com/RasaHQ/rasa/issues/4552)
+- **Issue a ser resolvida:** [Move code out of \_\_init\_\_.py](https://github.com/RasaHQ/rasa/issues/4552)
 
 - **O que foi feito:** Foi iniciada a refatoração dos construtores.
 
-- **[WIP] Pull Request aberto:** [Refactoring constructors](https://github.com/RasaHQ/rasa/pull/4845)
+- **[WIP] Pull Request aberto:** [Refactoring constructors](https://github.com/RasaHQ/rasa/pull/4847)
 
 #### Issue 2
 
