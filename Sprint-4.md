@@ -61,3 +61,21 @@
 - **O que foi feito:** Houve muita dificuldade para encontrar o que fazer em relação as duas técnicas,o nome de algumas variáveis foram alteradas.
 
 - **Pull Request aberto:** Nenhum
+
+### Lucas Penido
+
+#### Issue 1
+
+- **Issue a ser resolvida:** [Luis Schema Version incompatibility](https://github.com/RasaHQ/rasa/issues/1790) 
+
+- **O que foi feito:** No começo da sprint, gastou-se tempo coma resolução do problema do LUIS e após conversa com os mantenedores, as mudanças foram finalmente aceitas
+
+- **Pull Request aberto:** [Luis Schema Version incompatibility](https://github.com/GCES-2-2019-Rasa/rasa/pull/6)
+
+#### Issue 2
+
+- **Issue a ser resolvida:** Mudanças de clean e solid code 
+
+- **O que foi feito:** Aplicação de técnicas de Clean code e SOLID.
+
+- **Pull Request aberto:** [Applying CleanCode/SOLID](https://github.com/GCES-2-2019-Rasa/rasa/pull/9)
