@@ -17,7 +17,7 @@
 |[Add fix to changelog](https://github.com/RasaHQ/rasa/pull/4890/commits/5dd15d50b93b99bcf59b1374ad70a5390cc6bcb6) | Lucas Lermen e Lucas Penido |
     
 
-### Ícaro Pires
+## Ícaro Pires
 
 #### Individuais
 
@@ -45,7 +45,7 @@ Total: 17
 
 Total: 2
 
-### João Pedro	
+## João Pedro	
 #### Individuais
 
 Total: 5
@@ -60,7 +60,7 @@ Total: 5
 
 Total: 1
 
-### João Robson	
+## João Robson	
 #### Individuais 
 
 Total: 11
@@ -83,7 +83,7 @@ Total: 11
 
 Total: 1
 
-### Lucas Lermen
+## Lucas Lermen
 #### Individuais 
 
 * [Update CHANGELOG.rst](https://github.com/RasaHQ/rasa/pull/4890/commits/51f8ce485857b8aa401efe76db3a661802e6787a)
@@ -94,7 +94,7 @@ Total: 1
 
 Total: 8
 
-### Lucas Penido
+## Lucas Penido
 #### Individuais 
 
 * [Applying CleanCode/SOLID](https://github.com/GCES-2-2019-Rasa/rasa/pull/9/commits/4900b93caa610635a60f263e8367dc4ef584cee2)
@@ -105,16 +105,23 @@ Total: 1
 
 Total: 8
 
-### Luciana Ribeiro
+## Luciana Ribeiro
 #### Individuais 
 
-Total: X
+Total: 5
+
+* [Raise a exception when the number of intents is equal one](https://github.com/RasaHQ/rasa/pull/4831/commits/5d8d2b2f3a30b59eff03d3a9c3c6151abb8e8518)
+* [Changing exception to ValueError](https://github.com/RasaHQ/rasa/pull/4831/commits/37fc8f1936cb2013eb9f58f04e7484c4b76374d7)
+* [Deleting comments](https://github.com/RasaHQ/rasa/pull/4831/commits/8706352eefb5870bd04f0722143d62a9a14403e9)
+* [Add log showing intent content when is not possible to train](https://github.com/RasaHQ/rasa/pull/4831/commits/25c463fe07cbd19bb7d32d936841ab9611b6f081)
+* [Remove comments](https://github.com/RasaHQ/rasa/pull/4831/commits/19d1dd890cfb4b87d7ba258824e9f7bf7b47200e)
+
 
 #### Pareamento 
 
-Total: X
+Total: 0
 
-### Vinicius Lima
+## Vinicius Lima
 #### Individuais 
 
 Total: 17
