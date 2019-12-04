@@ -9,7 +9,10 @@
     
 
 ### Ícaro Pires
-- Individuais: **Contagem:** 17
+
+#### Individuais
+
+Total: 17
 
 * [Add missing dependency for running test](https://github.com/GCES-2-2019-Rasa/rasa/commit/30a64e88745d6109cb1bd6e9fd14a51a29d2ff4d)
 * [fixed changes position in changelog](https://github.com/GCES-2-2019-Rasa/rasa/commit/337f00453b0dd8c2612e2cf74d5ce3960b4fb04c)
@@ -26,28 +29,60 @@
 * [Drop Python3.5 support for parallel tests](https://github.com/GCES-2-2019-Rasa/rasa/commit/e3618c48bbdd9cc8f2590b5c6fdf90414caf82da)
 * [Add requested fixes from RasaHQ#4504](https://github.com/GCES-2-2019-Rasa/rasa/commit/b8840bda3db70ae1dca04877173710f266a0831d)
 
-- Pareamento: **Contagem:** 2 
+#### Pareamento
+
+Total: 2
 
 ### João Pedro	
-- Individuais: 
-- Pareamento: 
+#### Individuais 
+
+Total: X
+
+#### Pareamento 
+
+Total: X
 
 ### João Robson	
-- Individuais: 
-- Pareamento: 
+#### Individuais 
+
+Total: X
+
+#### Pareamento 
+
+Total: X
 
 ### Lucas Lermen
-- Individuais: 
-- Pareamento: 
+#### Individuais 
+
+Total: X
+
+#### Pareamento 
+
+Total: X
 
 ### Lucas Penido
-- Individuais: 
-- Pareamento: 
+#### Individuais 
+
+Total: X
+
+#### Pareamento 
+
+Total: X
 
 ### Luciana Ribeiro
-- Individuais: 
-- Pareamento: 
+#### Individuais 
+
+Total: X
+
+#### Pareamento 
+
+Total: X
 
 ### Vinícius
-- Individuais: 
-- Pareamento: 
+#### Individuais 
+
+Total: X
+
+#### Pareamento 
+
+Total: X
