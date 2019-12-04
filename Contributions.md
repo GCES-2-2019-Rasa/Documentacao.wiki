@@ -7,6 +7,7 @@ This file contains the contributions made by this group of the discipline GCES (
 |[Ícaro Pires](https://github.com/icaropires)|[#4677](https://github.com/RasaHQ/rasa/pull/4677)|
 |[João Pereira](https://github.com/jplpereira)|[#4711](https://github.com/RasaHQ/rasa/pull/4711)|
 |[João Robson](https://github.com/joaorobson)|[#4661](https://github.com/RasaHQ/rasa/pull/4661)|
+|[João Robson](https://github.com/joaorobson)|[#4842](https://github.com/RasaHQ/rasa/pull/4842)|
 |[Vinicius Bernardo](https://github.com/ViniciusBernardo)|[#4598](https://github.com/RasaHQ/rasa/pull/4598)|
 |[Vinicius Bernardo](https://github.com/ViniciusBernardo)|[#4497](https://github.com/RasaHQ/rasa/pull/4497)|
 |[Vinicius Bernardo](https://github.com/ViniciusBernardo)|[#4745](https://github.com/RasaHQ/rasa/pull/4745)|
