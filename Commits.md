@@ -48,11 +48,25 @@ Total: X
 ### João Robson	
 #### Individuais 
 
-Total: X
+Total: 11
+
+* [Add method to validate if domain is valid](https://github.com/RasaHQ/rasa/commit/dc20b1cf83a4f6cb2a1af3a64b93f23b887d6387)
+* [Test verify_domain method](https://github.com/RasaHQ/rasa/commit/8f9aaa6580848fac96635ba16c74ea97b40efaa8)
+* [Exit early if domain is not alright](https://github.com/RasaHQ/rasa/commit/5218b8c51099a8ec899e125d29328708256bec51)
+* [Test early exiting of validate_files method](https://github.com/RasaHQ/rasa/commit/59577d85bafcbf72f45196f883861a735cb8ef0a)
+* [Update CHANGELOG and documentation](https://github.com/RasaHQ/rasa/commit/410ac551feaa1643db773e8d7faf6b0710e926b8)
+* [Merge domain validation methods](https://github.com/RasaHQ/rasa/commit/c900da3a1b5bccd4a67b49e11ce432993ac81551)
+* [Fix docstring and update documentation of verify_domain_validity](https://github.com/RasaHQ/rasa/commit/09be4ca32bf1b1b2f72ab5979c9d6bd1afcd3dae)
+* [Fix import and change to f-string](https://github.com/RasaHQ/rasa/commit/f33db19a331cb0abed8781614e2c7ebad5133cbc)
+* [Add --random-seed argument in rasa split command](https://github.com/RasaHQ/rasa/pull/4842/commits/dd772201e424a2b77ef29ee50368626e7252f3f9) *
+* [Add random_seed parameter in split_nlu_examples method](https://github.com/RasaHQ/rasa/pull/4842/commits/9b0964429390e30f7435128a70f5450ed765a8cd) *
+* [Add test for split with random seed](https://github.com/RasaHQ/rasa/pull/4842/commits/dd1a5cbc3dd49a9f885b335cb61afcf2589d8d67) *
+ 
+\* -> Commits de PR esperando para ser aceito
 
 #### Pareamento 
 
-Total: X
+Total: 1
 
 ### Lucas Lermen
 #### Individuais 
