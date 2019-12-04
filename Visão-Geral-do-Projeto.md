@@ -9,7 +9,7 @@
 
 
 ### João Pedro:
-
+A maior dificuldade é que não tive muito tempo para entender o funcionamento do projeto haja vista que saímos de outro projeto para o Rasa no meio do período da disciplina.
 
 ### João Robson:	
 
