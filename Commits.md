@@ -5,7 +5,9 @@
 | Commit | Pareamento  |
 | :----: | :---------: |
 |[Added another logic value in one of the path ifs](https://github.com/RasaHQ/rasa/commit/a06daab297151c4f5bb13b17450d2f2dd02c9016) | Ícaro e João Pedro |
-|[Add validation for duplicated data example in multiple intents](https://github.com/RasaHQ/rasa/commit/110ce504a287fdefd4c3b9ead812348bac398134) | Ícaro, Vinícius e João Robson |
+|[Add validation for duplicated data example in multiple intents](https://github.com/RasaHQ/rasa/commit/110ce504a287fdefd4c3b9ead812348bac398134) | Ícaro, Vinícius Lima e João Robson |
+|[Make interactive learning not save intent payload input messages in nlu files](https://github.com/RasaHQ/rasa/commit/5da634dcc00481f94d8864b693dce2943f4d4f4d) | Vinícius Lima e Arthur Temporim |
+|[Improve tests for function added ate interactive module](https://github.com/RasaHQ/rasa/commit/75d81361dd16c61a7266d0616e3cce3920d5b182) | Vinícius Lima e Arthur Temporim |
     
 
 ### Ícaro Pires
@@ -95,11 +97,30 @@ Total: X
 
 Total: X
 
-### Vinícius
+### Vinícius Lima
 #### Individuais 
 
-Total: X
+Total: 17
+* [Add type annotation to new functions of interactive](https://github.com/RasaHQ/rasa/commit/a6b7c3a4aba704498171e867c46f5098afa442eb)
+* [Add test for function that remove intents before save nlu file on interactive mode](https://github.com/RasaHQ/rasa/commit/5adecbbde00c6a3d11d73e3e25a74f54a36f0098)
+* [Add test for function that retrieve intents from serialised domain](https://github.com/RasaHQ/rasa/commit/e955c00ed538538b123fbdd70f275d5db8f68894)
+* [Make filter simpler by checking if message starts with INTENT_MESSAGE_PREFIX](https://github.com/RasaHQ/rasa/commit/1c4083f6bcd9b617666a8f609f658836be42df24)
+* [Add tests for duplicated nlu data validator function](https://github.com/RasaHQ/rasa/commit/6dc3b7b401da14536e2b67f4725ab9808dd55a22)
+* [Updated CHANGELOG describing enhancement](https://github.com/RasaHQ/rasa/commit/8fc42674b34ebaa28352a3e1018225c0dc6e2c36)
+* [Added docs for validator that checks duplication in distinct intents](https://github.com/RasaHQ/rasa/commit/c1e70d09af48f653a5ec7f7812c3e88005c9d171)
+* [Updated validator to use nlu message object instead of its dict form](https://github.com/RasaHQ/rasa/commit/df2dd98fa0dc13b20f37fe49b02f1ca90a872c0c)
+* [Added test for logging raised for duplicated example in intents](https://github.com/RasaHQ/rasa/commit/11fc803d32cb6e3bdce70609c75112748c810da1)
+* [Fixed failure at validator test for python3.6 support](https://github.com/RasaHQ/rasa/commit/709eaa8bca4924b79cd26043d2dadf37d05b66fd)
+* [Remove duplicated_examples from validator to make code more cleaner](https://github.com/RasaHQ/rasa/commit/2a28ea22e4146cfa2a30ad9de4bf3bbf5cefdb1c)
+* [Moved call of validator for duplicated examples to verify all method](https://github.com/RasaHQ/rasa/commit/c0ff321bcc3c77cc736ffdb2dca46e482b749995)
+* [Added template name when creating BotUttered inside ActionUtterTemplate](https://github.com/RasaHQ/rasa/pull/4745/commits/b5eff5cc5fb5339265aec88b8ad95ebf9f52c9ed) *
+* [Adapted tests to recieve template name inside BotUttered metadata](https://github.com/RasaHQ/rasa/pull/4745/commits/6640bf9b33c2a881c0e7e0fd1b8d90094a568415) *
+* [Reformated files using black package](https://github.com/RasaHQ/rasa/pull/4745/commits/f985620cd5a43c7a25e475d54e4bf98b4939767d) *
+* [Updated CHANGELOG file](https://github.com/RasaHQ/rasa/pull/4745/commits/ab7a15b768713e205d0e1260a766f38222416897) *
+* [Added template name to all actions that generate BotUttered event](https://github.com/RasaHQ/rasa/pull/4745/commits/aa1084d47a013b7a9109744cd06332e7e34588ea) *
+
+\* -> Commits de PR esperando para ser aceito
 
 #### Pareamento 
 
-Total: X
+Total: 3
