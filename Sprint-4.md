@@ -79,3 +79,13 @@
 - **O que foi feito:** Aplicação de técnicas de Clean code e SOLID.
 
 - **Pull Request aberto:** [Applying CleanCode/SOLID](https://github.com/GCES-2-2019-Rasa/rasa/pull/9)
+
+### Vinicius Lima
+
+#### Issue 1
+
+- **Issue a ser resolvida:** [Add template id to bot event](https://github.com/RasaHQ/rasa/issues/4424)
+
+- **O que foi feito:** Foi adicionado o template_name nos metadados dos objetos `BotUttered` para as ações geradoras desse objeto
+
+- **Pull Request aberto:** [Add template name to bot event](https://github.com/RasaHQ/rasa/pull/4745)
