@@ -97,11 +97,13 @@ Total: 8
 ### Lucas Penido
 #### Individuais 
 
-Total: X
+* [Applying CleanCode/SOLID](https://github.com/GCES-2-2019-Rasa/rasa/pull/9/commits/4900b93caa610635a60f263e8367dc4ef584cee2)
+
+Total: 1
 
 #### Pareamento 
 
-Total: X
+Total: 8
 
 ### Luciana Ribeiro
 #### Individuais 
