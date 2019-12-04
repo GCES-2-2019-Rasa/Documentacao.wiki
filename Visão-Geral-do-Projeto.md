@@ -14,7 +14,7 @@ A comunicação se deu por telegram e presencialmente ao longo das aulas.
 <p align = "justify">A maior dificuldade é que não tive muito tempo para entender o funcionamento do projeto haja vista que saímos de outro projeto para o Rasa no meio do período da disciplina.
 
 ### João Robson:	
-
+<p align = "justify">A maior dificuldade foi compreender o relacionamento entre módulos e classes e como o fluxo de input dos arquivos que compõem a estrutura de conversa do bot no treinamento e o output das conversas realmente funciona. Sem um maior aprofundamento no código do Rasa, muitos componentes do framework aparentam funcionar como uma caixa preta e participar ou criar uma issue no projeto se torna bem complicado.
 
 ### Lucas Lermen:
 <p align = "justify">No começo do projeto, a maior dificuldade foi entender o funcionamento do mesmo. Após a fase inicial de entendimento, foi decidida a resolução de uma issue que, devido as constantes atualizações da dependência, se arrastou durante todo o semestre, o que prejudicou a resolução de outras issues.
