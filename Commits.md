@@ -5,9 +5,9 @@
 | Commit | Pareamento  |
 | :----: | :---------: |
 |[Added another logic value in one of the path ifs](https://github.com/RasaHQ/rasa/commit/a06daab297151c4f5bb13b17450d2f2dd02c9016) | Ícaro e João Pedro |
-|[Add validation for duplicated data example in multiple intents](https://github.com/RasaHQ/rasa/commit/110ce504a287fdefd4c3b9ead812348bac398134) | Ícaro, Vinícius Lima e João Robson |
-|[Make interactive learning not save intent payload input messages in nlu files](https://github.com/RasaHQ/rasa/commit/5da634dcc00481f94d8864b693dce2943f4d4f4d) | Vinícius Lima e Arthur Temporim |
-|[Improve tests for function added ate interactive module](https://github.com/RasaHQ/rasa/commit/75d81361dd16c61a7266d0616e3cce3920d5b182) | Vinícius Lima e Arthur Temporim |
+|[Add validation for duplicated data example in multiple intents](https://github.com/RasaHQ/rasa/commit/110ce504a287fdefd4c3b9ead812348bac398134) | Ícaro, Vinicius Lima e João Robson |
+|[Make interactive learning not save intent payload input messages in nlu files](https://github.com/RasaHQ/rasa/commit/5da634dcc00481f94d8864b693dce2943f4d4f4d) | Vinicius Lima e Arthur Temporim |
+|[Improve tests for function added ate interactive module](https://github.com/RasaHQ/rasa/commit/75d81361dd16c61a7266d0616e3cce3920d5b182) | Vinicius Lima e Arthur Temporim |
     
 
 ### Ícaro Pires
@@ -97,7 +97,7 @@ Total: X
 
 Total: X
 
-### Vinícius Lima
+### Vinicius Lima
 #### Individuais 
 
 Total: 17
