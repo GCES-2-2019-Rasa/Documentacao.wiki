@@ -108,14 +108,15 @@ Total: 8
 ## Luciana Ribeiro
 #### Individuais 
 
-Total: 5
+Total: 7
 
 * [Raise a exception when the number of intents is equal one](https://github.com/RasaHQ/rasa/pull/4831/commits/5d8d2b2f3a30b59eff03d3a9c3c6151abb8e8518)
 * [Changing exception to ValueError](https://github.com/RasaHQ/rasa/pull/4831/commits/37fc8f1936cb2013eb9f58f04e7484c4b76374d7)
 * [Deleting comments](https://github.com/RasaHQ/rasa/pull/4831/commits/8706352eefb5870bd04f0722143d62a9a14403e9)
 * [Add log showing intent content when is not possible to train](https://github.com/RasaHQ/rasa/pull/4831/commits/25c463fe07cbd19bb7d32d936841ab9611b6f081)
 * [Remove comments](https://github.com/RasaHQ/rasa/pull/4831/commits/19d1dd890cfb4b87d7ba258824e9f7bf7b47200e)
-
+* [Fix list index out of range error](https://github.com/RasaHQ/rasa/pull/4831/commits/ca0772e758647e54e59fbb68e8e60cfbc1b3f155)
+* [Add black formatting and fix some lint warning](https://github.com/RasaHQ/rasa/pull/4831/commits/533d398f8978d128fc9c04c6e5fc54df1868f176)
 
 #### Pareamento 
 
