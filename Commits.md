@@ -39,13 +39,19 @@ Total: 17
 Total: 2
 
 ### João Pedro	
-#### Individuais 
+#### Individuais
 
-Total: X
+Total: 5
+
+* [Add fix to changelog](https://github.com/RasaHQ/rasa/commit/528bb6c9676c4c5513d241733a0b0972dc6bdb78)
+* [Merge branch 'master' into fix-4694](https://github.com/RasaHQ/rasa/commit/ee16b206a9ad04e6c47d1020d0c670258194afb8)
+* [Update rasa/cli/scaffold.py](https://github.com/RasaHQ/rasa/commit/cfd0d8ed88a6cc28c9de02df6f80c07dc0527664)
+* [Moved changelog entry](https://github.com/RasaHQ/rasa/commit/f7e33ce4bdc0b147dfe487c5bfa6789c3b0aa438)
+* [Moved changelog entry](https://github.com/RasaHQ/rasa/commit/d33eca54a95179b787a4fd3600576f7c48438809)
 
 #### Pareamento 
 
-Total: X
+Total: 1
 
 ### João Robson	
 #### Individuais 
