@@ -4,27 +4,27 @@
 
 | Commit | Pareamento  |
 | :----: | :---------: |
-|(Added another logic value in one of the path ifs)[https://github.com/RasaHQ/rasa/commit/a06daab297151c4f5bb13b17450d2f2dd02c9016] | Ícaro e João Pedro |
-|(Add validation for duplicated data example in multiple intents)[https://github.com/RasaHQ/rasa/commit/110ce504a287fdefd4c3b9ead812348bac398134] | Ícaro, Vinícius e João Robson |    
+|[Added another logic value in one of the path ifs](https://github.com/RasaHQ/rasa/commit/a06daab297151c4f5bb13b17450d2f2dd02c9016) | Ícaro e João Pedro |
+|[Add validation for duplicated data example in multiple intents](https://github.com/RasaHQ/rasa/commit/110ce504a287fdefd4c3b9ead812348bac398134) | Ícaro, Vinícius e João Robson |
     
 
 ### Ícaro Pires
 - Individuais: **Contagem:** 17
 
-* (Add missing dependency for running test)[https://github.com/GCES-2-2019-Rasa/rasa/commit/30a64e88745d6109cb1bd6e9fd14a51a29d2ff4d]    
-* (fixed changes position in changelog)[https://github.com/GCES-2-2019-Rasa/rasa/commit/337f00453b0dd8c2612e2cf74d5ce3960b4fb04c]    
-* (Pass number of jobs from Make to pytest)[https://github.com/GCES-2-2019-Rasa/rasa/commit/6108d22731d6da04f54f8c525deed34364865f0b]    
-* (Fix binding to ports problem when running tests in parallel )[https://github.com/GCES-2-2019-Rasa/rasa/commit/196772123e32dd4689a0888f1daefc07a7e81ac0]    
-* (Fix parallel tests for tests/test_server.py)[https://github.com/GCES-2-2019-Rasa/rasa/commit/5189633e0ae4014f307f06614a60db6c3ecc641c]    
-* (Unify event loop used on tests to viabilize parallelization)[https://github.com/GCES-2-2019-Rasa/rasa/commit/af83a855f786d6081d7f99e8adb8be8c04fe720d]    
-* (Add fixture for trainning tests models at specific temporary path)[https://github.com/GCES-2-2019-Rasa/rasa/commit/df9d649c1b3a52b80a8a9f5ed8212197aaaa5d01]    
-* (Parallelize tests on Travis and add pytest-xdist dependency)[https://github.com/GCES-2-2019-Rasa/rasa/commit/b5e05c7847ed2005a98fd08c4ba20a1d2dc571bc]    
-* (Update documentation with "tests in parallel" information)[https://github.com/GCES-2-2019-Rasa/rasa/commit/5bdce64a8864f23b93f89e2747260e3979a695b6]    
-* (Ajust some details for running tests in parallel)[https://github.com/GCES-2-2019-Rasa/rasa/commit/1b066fb2f9a6aaee2ded667943ee188419065846]    
-* (Adjust job values and some waiting times at the tests)[Adjust job values and some waiting times at the tests]    
-* (Update pytest and decrease number of jobs on running tests, to make build more stable)[https://github.com/GCES-2-2019-Rasa/rasa/commit/d975ce545a19bf546590cf29d67cf3480bc4e8dc]    
-* (Drop Python3.5 support for parallel tests)[https://github.com/GCES-2-2019-Rasa/rasa/commit/e3618c48bbdd9cc8f2590b5c6fdf90414caf82da]    
-* (Add requested fixes from RasaHQ#4504)[https://github.com/GCES-2-2019-Rasa/rasa/commit/b8840bda3db70ae1dca04877173710f266a0831d]    
+* [Add missing dependency for running test](https://github.com/GCES-2-2019-Rasa/rasa/commit/30a64e88745d6109cb1bd6e9fd14a51a29d2ff4d)
+* [fixed changes position in changelog](https://github.com/GCES-2-2019-Rasa/rasa/commit/337f00453b0dd8c2612e2cf74d5ce3960b4fb04c)
+* [Pass number of jobs from Make to pytest](https://github.com/GCES-2-2019-Rasa/rasa/commit/6108d22731d6da04f54f8c525deed34364865f0b)
+* [Fix binding to ports problem when running tests in parallel ](https://github.com/GCES-2-2019-Rasa/rasa/commit/196772123e32dd4689a0888f1daefc07a7e81ac0)
+* [Fix parallel tests for tests/test\_server.py](https://github.com/GCES-2-2019-Rasa/rasa/commit/5189633e0ae4014f307f06614a60db6c3ecc641c)
+* [Unify event loop used on tests to viabilize parallelization](https://github.com/GCES-2-2019-Rasa/rasa/commit/af83a855f786d6081d7f99e8adb8be8c04fe720d)
+* [Add fixture for trainning tests models at specific temporary path](https://github.com/GCES-2-2019-Rasa/rasa/commit/df9d649c1b3a52b80a8a9f5ed8212197aaaa5d01)
+* [Parallelize tests on Travis and add pytest-xdist dependency](https://github.com/GCES-2-2019-Rasa/rasa/commit/b5e05c7847ed2005a98fd08c4ba20a1d2dc571bc)
+* [Update documentation with "tests in parallel" information](https://github.com/GCES-2-2019-Rasa/rasa/commit/5bdce64a8864f23b93f89e2747260e3979a695b6)
+* [Ajust some details for running tests in parallel](https://github.com/GCES-2-2019-Rasa/rasa/commit/1b066fb2f9a6aaee2ded667943ee188419065846)
+* [Adjust job values and some waiting times at the tests](https://github.com/RasaHQ/rasa/commit/2500363cce78216831c65bd08c7d59bff53e706d)
+* [Update pytest and decrease number of jobs on running tests, to make build more stable](https://github.com/GCES-2-2019-Rasa/rasa/commit/d975ce545a19bf546590cf29d67cf3480bc4e8dc)
+* [Drop Python3.5 support for parallel tests](https://github.com/GCES-2-2019-Rasa/rasa/commit/e3618c48bbdd9cc8f2590b5c6fdf90414caf82da)
+* [Add requested fixes from RasaHQ#4504](https://github.com/GCES-2-2019-Rasa/rasa/commit/b8840bda3db70ae1dca04877173710f266a0831d)
 
 - Pareamento: **Contagem:** 2 
 
