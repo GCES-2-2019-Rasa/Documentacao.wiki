@@ -1,6 +1,8 @@
 # Organização da Equipe: 
+<p align="justify">A equipe optou por trabalhar da maneira que fosse mais confortável, sendo assim, houve uma dupla de pareamento e o restante da equipe optou por trabalhar só e ir se ajudando</p>
 
-
+### Comunicação: 
+A comunicação se deu por telegram e presencialmente ao longo das aulas. 
 
 
 # Dificuldades com o Projeto:
@@ -21,7 +23,7 @@
 
 
 ### Luciana Ribeiro:
-
+<p align="justify">Eu senti muita dificuldade por não conhecer a linguagem e nem o framwork, então eu não sabia exatamente como funcionava, apesar de saber o básico. Eu demorei muito pra entender como rodava as minhas modificações para testá-las. Mas depois o desenvolvimento se tornou mais fácil e eu comecei a gostar muito. O que mais me prejudicou foi a falta de tempo pra me dedicar como gostaria.</p>
 
 ### Vinicius Lima:
 <p align = "justify">Entender o funcionamento e a estrutura do Rasa já que cada arquivo possui uma alta dependência de objetos e funções criadas em outro arquivo. Isso faz com que leve bastante tempo para entender até mesmo como uma simples feature funciona no Rasa
