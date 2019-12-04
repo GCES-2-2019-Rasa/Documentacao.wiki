@@ -3,3 +3,4 @@
 - [[:heavy_check_mark: Sprint 3 | Sprint 3]]
 - [[:heavy_check_mark: Sprint 4 | Sprint 4]]
 - [[:heavy_check_mark: Contributions | Contributions]]
+- [[:heavy_check_mark: Commits | Commits]]
