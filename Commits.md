@@ -7,7 +7,14 @@
 |[Added another logic value in one of the path ifs](https://github.com/RasaHQ/rasa/commit/a06daab297151c4f5bb13b17450d2f2dd02c9016) | Ícaro e João Pedro |
 |[Add validation for duplicated data example in multiple intents](https://github.com/RasaHQ/rasa/commit/110ce504a287fdefd4c3b9ead812348bac398134) | Ícaro, Vinicius Lima e João Robson |
 |[Make interactive learning not save intent payload input messages in nlu files](https://github.com/RasaHQ/rasa/commit/5da634dcc00481f94d8864b693dce2943f4d4f4d) | Vinicius Lima e Arthur Temporim |
-|[Improve tests for function added ate interactive module](https://github.com/RasaHQ/rasa/commit/75d81361dd16c61a7266d0616e3cce3920d5b182) | Vinicius Lima e Arthur Temporim |
+|[Allowing versions 5 or below of LUIS to be trained](https://github.com/RasaHQ/rasa/pull/4890/commits/ed9ec0eb30383dab62e8e90141d5c1c3ca58625a) | Lucas Lermen e Lucas Penido|
+|[Add warn message for Luis version incompatibility.](https://github.com/RasaHQ/rasa/pull/4890/commits/a5b7da7a2714105d68fea23103f63a2bb062b24d) | Lucas Lermen e Lucas Penido |
+|[Validating LUIS schema structure](https://github.com/RasaHQ/rasa/pull/4890/commits/4fd396bc8c727a5800e6883e676dda18fde3b1a4) |Lucas Lermen e Lucas Penido |
+|[Aplying black](https://github.com/RasaHQ/rasa/pull/4890/commits/d03920b073b3109d6898e87622759340349512e6) | Lucas Lermen e Lucas Penido |
+|[Changing warnings to logging to warn user](https://github.com/RasaHQ/rasa/pull/4890/commits/7522b7654dc596a26722879af78d85b0779c833c) | Lucas Lermen e Lucas Penido |
+|[Fixing magic number](https://github.com/RasaHQ/rasa/pull/4890/commits/70e8d841720f5cc8af4cb88fa745a1e6f9a6c5f5) | Lucas Lermen e Lucas Penido |
+|[Removing unused validations](https://github.com/RasaHQ/rasa/pull/4890/commits/f603fc4dbf7e29001bf86f17008648d871650a5c) | Lucas Lermen e Lucas Penido |
+|[Add fix to changelog](https://github.com/RasaHQ/rasa/pull/4890/commits/5dd15d50b93b99bcf59b1374ad70a5390cc6bcb6) | Lucas Lermen e Lucas Penido |
     
 
 ### Ícaro Pires
@@ -79,11 +86,13 @@ Total: 1
 ### Lucas Lermen
 #### Individuais 
 
-Total: X
+* [Update CHANGELOG.rst](https://github.com/RasaHQ/rasa/pull/4890/commits/51f8ce485857b8aa401efe76db3a661802e6787a)
+
+Total: 1
 
 #### Pareamento 
 
-Total: X
+Total: 8
 
 ### Lucas Penido
 #### Individuais 
