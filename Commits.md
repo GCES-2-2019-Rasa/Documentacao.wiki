@@ -28,6 +28,9 @@ Total: 17
 * [Update pytest and decrease number of jobs on running tests, to make build more stable](https://github.com/GCES-2-2019-Rasa/rasa/commit/d975ce545a19bf546590cf29d67cf3480bc4e8dc)
 * [Drop Python3.5 support for parallel tests](https://github.com/GCES-2-2019-Rasa/rasa/commit/e3618c48bbdd9cc8f2590b5c6fdf90414caf82da)
 * [Add requested fixes from RasaHQ#4504](https://github.com/GCES-2-2019-Rasa/rasa/commit/b8840bda3db70ae1dca04877173710f266a0831d)
+* [Yield event loop while receiving messages on rasa shell](https://github.com/RasaHQ/rasa/commit/faeb16c9e6ae8dbfce6400355eb9fecd1334d366)
+* [Add fix to changelog](https://github.com/RasaHQ/rasa/commit/35c6ef4de3487c1a7b65d36605ae6b8f4ef8c779)
+* [Add requested fixes for #4677](https://github.com/RasaHQ/rasa/commit/577b4b63d46964b66f19e2ef9cce8db3596f4840)
 
 #### Pareamento
 
