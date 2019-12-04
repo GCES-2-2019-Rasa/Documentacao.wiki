@@ -15,7 +15,7 @@ A maior dificuldade é que não tive muito tempo para entender o funcionamento d
 
 
 ### Lucas Lermen:
-
+No começo do projeto, a maior dificuldade foi entender o funcionamento do mesmo. Após a fase inicial de entendimento, foi decidida a resolução de uma issue que, devido as constantes atualizações da dependência, se arrastou durante todo o semestre, o que prejudicou a resolução de outras issues.
 
 ### Lucas Penido:
 
